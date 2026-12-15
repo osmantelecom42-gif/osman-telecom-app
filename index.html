@@ -10,9 +10,11 @@ html { scroll-behavior:smooth; }
 body {
   font-family:"Noto Sans Bengali","Hind Siliguri",sans-serif;
   background:
-    radial-gradient(560px 320px at 50% -60px, rgba(45,212,191,.28), rgba(45,212,191,0) 70%),
-    radial-gradient(520px 300px at 85% 220px, rgba(56,189,248,.22), rgba(56,189,248,0) 70%),
-    linear-gradient(180deg,#e8f4ff 0%,#f7fbff 42%,#eafaf3 100%);
+    radial-gradient(560px 320px at 50% -60px, rgba(167,139,250,.42), rgba(167,139,250,0) 70%),
+    radial-gradient(520px 300px at 88% 210px, rgba(244,114,182,.30), rgba(244,114,182,0) 70%),
+    radial-gradient(480px 300px at 8% 520px, rgba(251,191,36,.26), rgba(251,191,36,0) 70%),
+    radial-gradient(520px 340px at 92% 980px, rgba(45,212,191,.28), rgba(45,212,191,0) 70%),
+    linear-gradient(180deg,#f1eaff 0%,#fff7ed 38%,#fdf2f8 68%,#ecfdf5 100%);
   min-height:100vh; display:flex; flex-direction:column; align-items:center;
   padding:40px 20px 34px; text-align:center; color:#0f2a43;
   -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
@@ -21,7 +23,7 @@ body {
 @keyframes floaty { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-9px)} }
 .logo {
   width:170px; height:170px;
-  filter:drop-shadow(0 22px 30px rgba(7,89,133,.32)) drop-shadow(0 4px 10px rgba(13,148,136,.22));
+  filter:drop-shadow(0 22px 30px rgba(124,58,237,.38)) drop-shadow(0 5px 12px rgba(245,158,11,.30));
   animation:logotilt 5s ease-in-out infinite alternate;
 }
 @keyframes logotilt {
@@ -31,29 +33,29 @@ body {
 h1 {
   margin-top:28px; font-size:34px; line-height:1.35; font-weight:800; text-align:center; letter-spacing:.2px;
   color:transparent;
-  background:linear-gradient(100deg,#0b2f5e 0%,#075985 30%,#0e7490 44%,#2dd4bf 50%,#0e7490 56%,#075985 72%,#0b2f5e 100%);
+  background:linear-gradient(100deg,#4c1d95 0%,#7c3aed 24%,#db2777 42%,#f59e0b 50%,#f43f5e 58%,#9333ea 76%,#4c1d95 100%);
   background-size:200% auto;
   -webkit-background-clip:text; background-clip:text;
   animation:titleshine 3s linear infinite, titleglow 2.4s ease-in-out infinite;
 }
 @keyframes titleshine { to { background-position:200% center; } }
 @keyframes titleglow {
-  0%,100%{ filter:drop-shadow(0 2px 4px rgba(7,89,133,.25)); }
-  50%{ filter:drop-shadow(0 2px 10px rgba(7,89,133,.5)); }
+  0%,100%{ filter:drop-shadow(0 2px 5px rgba(147,51,234,.35)); }
+  50%{ filter:drop-shadow(0 3px 13px rgba(219,39,119,.55)); }
 }
 }
-.sub { margin-top:14px; font-size:16px; font-weight:600; color:#3d5a73; line-height:1.65; }
+.sub { margin-top:14px; font-size:16px; font-weight:600; color:#5b3a6e; line-height:1.65; }
 .dl {
   position:relative; overflow:hidden;
   display:inline-block; margin-top:32px; padding:17px 58px;
   font-size:22px; font-weight:800; letter-spacing:.3px; color:#fff; text-decoration:none;
-  background:linear-gradient(135deg,#0ea5e9 0%,#0369a1 52%,#0f766e 115%);
+  background:linear-gradient(135deg,#7c3aed 0%,#db2777 55%,#f59e0b 125%);
   border:1px solid rgba(255,255,255,.45);
   border-radius:999px;
-  box-shadow:0 7px 0 #083b66, 0 18px 34px rgba(3,105,161,.42), inset 0 1px 0 rgba(255,255,255,.55);
+  box-shadow:0 7px 0 #581c87, 0 18px 36px rgba(219,39,119,.45), inset 0 1px 0 rgba(255,255,255,.55);
   transition:transform .08s ease, box-shadow .08s ease;
 }
-.dl:active { transform:translateY(5px); box-shadow:0 2px 0 #083b66, 0 8px 18px rgba(3,105,161,.38), inset 0 1px 0 rgba(255,255,255,.5); }
+.dl:active { transform:translateY(5px); box-shadow:0 2px 0 #581c87, 0 8px 18px rgba(219,39,119,.40), inset 0 1px 0 rgba(255,255,255,.5); }
 .dl::after {
   content:""; position:absolute; top:0; left:-80%;
   width:45%; height:100%;
@@ -62,32 +64,33 @@ h1 {
   animation:dlshine 2.8s ease-in-out infinite;
 }
 @keyframes dlshine { 0%{left:-80%} 55%,100%{left:130%} }
-.meta { margin-top:18px; font-size:14px; font-weight:600; color:#40627e; background:rgba(255,255,255,.72); border:1px solid rgba(7,89,133,.14); border-radius:999px; padding:6px 16px; box-shadow:0 4px 14px rgba(7,89,133,.08); }
+.meta { margin-top:18px; font-size:14px; font-weight:700; color:#6d28d9; background:linear-gradient(90deg,#ede9fe,#fdf2f8,#fef3c7); border:1px solid rgba(219,39,119,.28); border-radius:999px; padding:6px 16px; box-shadow:0 4px 14px rgba(147,51,234,.18); }
 .see-below {
-  margin-top:14px; font-size:15px; font-weight:700; color:#0f766e;
+  margin-top:14px; font-size:15px; font-weight:700; color:#be185d;
   text-decoration:underline; text-underline-offset:3px;
 }
 .see-below .arr { display:inline-block; animation:bob 1.6s ease-in-out infinite; }
 @keyframes bob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(3px)} }
 .guide {
   margin-top:32px; width:100%; max-width:380px; text-align:left;
-  background:linear-gradient(180deg,#ffffff,#fbfdff); border:1px solid rgba(7,89,133,.10);
+  background:linear-gradient(180deg,#ffffff,#faf5ff); border:1px solid rgba(124,58,237,.18); border-top:5px solid #7c3aed;
   border-radius:22px; padding:22px 24px;
-  box-shadow:0 18px 38px rgba(7,47,94,.13), 0 3px 10px rgba(7,47,94,.07);
+  box-shadow:0 18px 38px rgba(124,58,237,.16), 0 3px 10px rgba(219,39,119,.08);
 }
-.guide h2 { font-size:18px; color:#0b3d6e; margin-bottom:12px; text-align:center; }
+.guide h2 { font-size:18px; color:#6d28d9; margin-bottom:12px; text-align:center; }
 .guide ol { padding-left:20px; font-size:15px; line-height:1.95; color:#2c4356; }
 .warn-sec { margin-top:38px; width:100%; max-width:400px; text-align:center; }
-.warn-sec h2 { font-size:20px; color:#0b3d6e; line-height:1.55; }
+.warn-sec h2 { font-size:20px; color:#be123c; line-height:1.55; }
 .warn-sec .reassure { margin-top:10px; font-size:15px; color:#3d5a73; line-height:1.75; }
 .shot-block { margin-top:24px; }
-.shot-label { font-size:16px; font-weight:700; color:#0b3d6e; margin-bottom:12px; }
+.shot-label { font-size:16px; font-weight:700; color:#0f766e; margin-bottom:12px; }
 .shot-frame {
   border-radius:20px; cursor:pointer;
   box-shadow:0 24px 44px rgba(7,47,94,.26), 0 4px 14px rgba(7,47,94,.14);
   animation:swayL 5s ease-in-out infinite alternate;
 }
 .shot-block.even .shot-frame { animation-name:swayR; }
+.shot-block.even .shot-label { color:#b45309; }
 @keyframes swayL {
   from { transform:perspective(700px) rotateY(-6deg) rotateX(1.5deg); }
   to { transform:perspective(700px) rotateY(6deg) rotateX(-1.5deg); }
@@ -155,16 +158,16 @@ h1 {
 .zoom-note { margin-top:10px; font-size:13px; color:#777; }
 .steps-card {
   margin-top:32px; width:100%; max-width:400px; text-align:left;
-  background:linear-gradient(180deg,#ffffff,#fbfdff); border:1px solid rgba(7,89,133,.10);
+  background:linear-gradient(180deg,#ffffff,#ecfdf5); border:1px solid rgba(5,150,105,.18); border-top:5px solid #059669;
   border-radius:22px; padding:22px 24px;
-  box-shadow:0 18px 38px rgba(7,47,94,.13), 0 3px 10px rgba(7,47,94,.07);
+  box-shadow:0 18px 38px rgba(5,150,105,.15), 0 3px 10px rgba(245,158,11,.10);
 }
-.steps-card h2 { font-size:18px; color:#0b3d6e; margin-bottom:14px; text-align:center; }
+.steps-card h2 { font-size:18px; color:#047857; margin-bottom:14px; text-align:center; }
 .step-row { display:flex; gap:11px; align-items:flex-start; margin-top:12px; font-size:15px; line-height:1.7; color:#2c4356; }
 .step-num { width:24px; height:24px; border-radius:50%; flex:none; color:#fff; font-size:14px; font-weight:700; line-height:24px; text-align:center; margin-top:1px; }
-.step-num.b { background:linear-gradient(135deg,#0284c7,#075985); box-shadow:0 4px 10px rgba(3,105,161,.35); }
-.step-num.g { background:linear-gradient(135deg,#16a34a,#0f766e); box-shadow:0 4px 10px rgba(15,118,110,.35); }
-.step-num.r { background:linear-gradient(135deg,#e11d48,#b91c1c); box-shadow:0 4px 10px rgba(185,28,28,.32); }
+.step-num.b { background:linear-gradient(135deg,#8b5cf6,#6d28d9); box-shadow:0 4px 10px rgba(124,58,237,.40); }
+.step-num.g { background:linear-gradient(135deg,#10b981,#047857); box-shadow:0 4px 10px rgba(5,150,105,.40); }
+.step-num.r { background:linear-gradient(135deg,#f59e0b,#e11d48); box-shadow:0 4px 10px rgba(225,29,72,.38); }
 .steps-note { margin-top:13px; font-size:13.5px; color:#666; line-height:1.6; border-top:1px dashed #ddd; padding-top:11px; }
 .lightbox {
   display:none; position:fixed; inset:0; z-index:99; background:rgba(0,0,0,.88);
@@ -181,7 +184,7 @@ h1 {
 <h1>Our Osman Telecom<br>Mobile App</h1>
 <p class="sub">ফ্লেক্সিলোড &bull; ড্রাইভ অফার &bull; মোবাইল ব্যাংকিং<br>বিল পেমেন্ট &bull; সিম</p>
 <a class="dl" href="OSMAN-TELECOM-Customer-v3.apk">&#11015; Download Now</a>
-<p class="meta">ভার্সন 3.1 &bull; 5.6 MB &bull; Android-এর জন্য</p>
+<p class="meta">ভার্সন 3.1 &bull; 5.89 MB &bull; Android-এর জন্য</p>
 <a class="see-below" href="#install-guide"><span class="arr">&#128071;</span> নির্দেশনা গুলো দেখুন</a>
 <div class="guide" id="install-guide">
 <h2>ইনস্টল করবেন যেভাবে</h2>
